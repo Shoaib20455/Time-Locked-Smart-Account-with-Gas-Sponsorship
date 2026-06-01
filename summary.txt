@@ -1,0 +1,22 @@
+In eth, erc 4337 is a framework that everyones agreed upon for sending user operations
+alt mempools are group of nodes that are facilitatinh the user operations
+
+
+
+
+
+
+ERC-4337 = Smart Wallets Banane Ka Naya Tarika
+
+Users → UserOperations create karte hain
+
+Mempool → Inhe store karta hai (waiting area)
+
+Bundler → Mempool se uthata hai → Bundle banata hai
+
+Blockchain → Final transaction accept karta hai
+
+
+npm install @account-abstraction/contracts
+npm install @account-abstraction/sdk
+npm install ethers
